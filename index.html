@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créateur de Chapitre Space Marine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Créateur de Chapitre Space Marine</h1>
+
+  <div id="form-container">
+    <h2>Créer / Personnaliser le Chapitre</h2>
+
+    <form id="chapter-form">
+      <label for="name">Nom du Chapitre :</label>
+      <input type="text" id="name" required>
+
+      <label for="insignia">Insigne (image) :</label>
+      <input type="file" id="insignia" accept="image/*">
+
+      <label for="history">Histoire :</label>
+      <textarea id="history" rows="4" cols="50"></textarea>
+
+      <label for="homeworld">Monde / Vaisseau Maison :</label>
+      <input type="text" id="homeworld">
+
+      <label for="chapterMaster">Maître de Chapitre :</label>
+      <input type="text" id="chapterMaster">
+
+      <h2>Colorisation du Space Marine</h2>
+
+      <label for="paint-part">Zone à colorier :</label>
+      <select id="paint-part">
+        <option value="helmet">Casque</option>
+        <option value="shoulders">Épaulières</option>
+        <option value="arms">Bras</option>
+        <option value="torso">Torse</option>
+        <option value="legs">Jambes</option>
+      </select>
+
+      <label for="paint-color">Couleur :</label>
+      <input type="color" id="paint-color" value="#ff0000">
+
+      <div class="button-row">
+        <button type="button" id="apply-color-btn">Appliquer la couleur</button>
+        <button type="button" id="reset-colors-btn">Réinitialiser la colorisation</button>
+      </div>
+
+      <div id="marine-editor">
+        <canvas id="marine-canvas" width="600" height="832"></canvas>
+      </div>
+
+      <div class="button-row">
+        <button type="button" id="save-btn">Sauvegarder</button>
+        <button type="button" id="new-btn">Nouveau Chapitre</button>
+        <button type="button" id="export-pdf-btn">Exporter PDF</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="chapters-list">
+    <h2>Chapitres Sauvegardés</h2>
+    <table id="chapters-table">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="chapters-tbody"></tbody>
+    </table>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

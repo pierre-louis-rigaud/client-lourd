@@ -1,0 +1,33 @@
+{
+  "name": "client-lourd",
+  "version": "1.0.0",
+  "description": "Application desktop pour créer des chapitres Space Marines personnalisés",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pierre-louis-rigaud/client-lourd.git"
+  },
+  "keywords": [
+    "electron",
+    "space marine",
+    "warhammer 40k"
+  ],
+  "author": "pierre-louis-rigaud",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pierre-louis-rigaud/client-lourd/issues"
+  },
+  "homepage": "https://github.com/pierre-louis-rigaud/client-lourd#readme",
+  "devDependencies": {
+    "electron": "^41.0.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "jspdf": "^4.2.1"
+  }
+}

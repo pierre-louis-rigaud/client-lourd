@@ -1,0 +1,114 @@
+body {
+  font-family: 'Cinzel', serif;
+  margin: 20px;
+  background: linear-gradient(135deg, #000000 0%, #001122 50%, #002244 100%);
+  background-attachment: fixed;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+h1, h2 {
+  color: #00ff88;
+  text-shadow: 0 0 10px #00ff88;
+  text-align: center;
+}
+
+#form-container,
+#chapters-list {
+  background: rgba(0, 20, 40, 0.9);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+  border: 1px solid #00ff88;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #00ff88;
+}
+
+input,
+textarea,
+select {
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #00ff88;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e0e0e0;
+  font-family: 'Cinzel', serif;
+}
+
+textarea {
+  background: #f4f1e8;
+  border: 2px solid #8b4513;
+  color: #8b4513;
+  font-family: 'Cinzel', serif;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: linear-gradient(45deg, #00ff88, #008855);
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 255, 136, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(45deg, #00ffaa, #00aa77);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 255, 136, 0.5);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+#chapters-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 20, 40, 0.8);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #00ff88;
+  padding: 12px;
+  text-align: left;
+  color: #e0e0e0;
+}
+
+th {
+  background: rgba(0, 255, 136, 0.2);
+  color: #00ff88;
+}
+
+#marine-editor {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#marine-canvas {
+  max-width: 100%;
+  border: 2px solid #00ff88;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.25);
+}
